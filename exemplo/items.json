@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "City Shuttle",
+      "perception": 88,
+      "decision": 82,
+      "oversight": 64,
+      "fallback": 79
+    },
+    {
+      "name": "Warehouse Bot",
+      "perception": 76,
+      "decision": 71,
+      "oversight": 58,
+      "fallback": 84
+    },
+    {
+      "name": "Delivery Drone",
+      "perception": 69,
+      "decision": 63,
+      "oversight": 47,
+      "fallback": 58
+    }
+  ]
+}
